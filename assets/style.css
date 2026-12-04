@@ -55,6 +55,13 @@ ul.check li::before{content:"\2610";position:absolute;left:0;color:var(--accent)
 .callout{border-left:4px solid var(--accent);background:var(--wash);
 border-radius:0 var(--radius) var(--radius) 0;padding:1rem 1.2rem;margin:1.4rem 0}
 .callout p{margin:0}
+section.embed{background:var(--wash)}
+.embedbox{min-height:280px;border:1px solid var(--line);border-radius:var(--radius);
+padding:1rem;background:var(--bg);margin:1rem 0 .6rem}
+.embedbox:has(> *:not(script)){padding:0;border:0;background:transparent}
+.powered{font:12px/1.5 ui-sans-serif,system-ui,sans-serif;color:var(--muted);text-align:center;
+margin:.2rem 0 0}
+.powered a{color:var(--accent)}
 .next{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 .next a{display:block;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:12px;
 text-decoration:none;color:var(--ink);background:var(--bg)}
